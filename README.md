@@ -48,3 +48,11 @@ Publication reference and DOI will be added when available.
 ## Project
 
 SIGALT — www.sigalt.com
+
+## License
+
+SIGALT Ads Monitoring is released under the MIT License.
+
+Copyright (c) 2026 Eduardo Juventino Ramírez Chávez.
+
+See the [LICENSE](LICENSE) file for details.
